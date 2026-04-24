@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Guzman — Project Manager</title>
+  <meta name="description" content="Interactive resume of David Guzman, a results-driven Project Manager specializing in IT infrastructure, telecommunications, and regulatory permitting." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-gradient"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>DG<span class="logo-bracket">/&gt;</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <p class="hero-eyebrow reveal">
+          <span class="dot"></span> Available for new opportunities
+        </p>
+        <h1 class="hero-title">
+          <span class="hero-line reveal">Hi, I'm</span>
+          <span class="hero-name reveal">
+            <span class="shimmer">David Guzman.</span>
+          </span>
+          <span class="hero-line reveal">I lead <span class="typed" id="typed"></span><span class="caret"></span></span>
+        </h1>
+        <p class="hero-sub reveal">
+          Results-driven Project Manager orchestrating complex, multi-site initiatives
+          across <strong>IT infrastructure</strong>, <strong>telecommunications</strong>,
+          <strong>land development</strong>, and <strong>regulatory permitting</strong>.
+          Managing budgets up to <strong>$30M</strong> with on-time delivery.
+        </p>
+        <div class="hero-ctas reveal">
+          <a href="#experience" class="btn btn-primary">
+            <span>Explore My Work</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <div class="stat-num" data-count="18">0</div>
+            <div class="stat-label">Years Leading Projects</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-count="30" data-prefix="$" data-suffix="M">0</div>
+            <div class="stat-label">Peak Budget Managed</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-count="117" data-suffix="+">0</div>
+            <div class="stat-label">Facilities Deployed</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-count="100" data-suffix="%">0</div>
+            <div class="stat-label">Compliance Focus</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about">
+        <div class="mouse"><div class="wheel"></div></div>
+        <span>scroll</span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="section-header reveal">
+        <span class="section-num">01</span>
+        <h2 class="section-title">About</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a Project Manager based in <strong>Ocala, FL</strong>, with a track record of leading
+            <strong>end-to-end project lifecycles</strong> across complex regulated industries.
+            From enterprise data center migrations at <strong>Florida Power &amp; Light</strong> to
+            multi-site telecom rollouts across <strong>117+ Department of Corrections facilities</strong>,
+            I bring structure to ambiguity.
+          </p>
+          <p>
+            My strength is sitting at the intersection of <strong>engineering, regulatory,
+            and executive stakeholders</strong> — translating technical detail into clear
+            business outcomes while keeping schedules, budgets, and risks on-track.
+          </p>
+          <div class="about-meta">
+            <div class="meta-row"><span>Location</span><strong>Ocala, FL</strong></div>
+            <div class="meta-row"><span>Focus</span><strong>Program &amp; Project Management</strong></div>
+            <div class="meta-row"><span>Methodologies</span><strong>Agile · Scrum · Waterfall</strong></div>
+            <div class="meta-row"><span>Industries</span><strong>IT · Telecom · Land Development · Utilities</strong></div>
+          </div>
+        </div>
+        <div class="about-card reveal">
+          <div class="card-header">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <span class="card-title">david.guzman.pm</span>
+          </div>
+          <pre class="code"><code><span class="c-kw">const</span> <span class="c-var">david</span> = {
+  <span class="c-prop">role</span>: <span class="c-str">"Senior Project Manager"</span>,
+  <span class="c-prop">location</span>: <span class="c-str">"Ocala, FL"</span>,
+  <span class="c-prop">superpowers</span>: [
+    <span class="c-str">"Regulatory Coordination"</span>,
+    <span class="c-str">"Risk Mitigation"</span>,
+    <span class="c-str">"Stakeholder Alignment"</span>,
+  ],
+  <span class="c-prop">budgetsManaged</span>: <span class="c-str">"up to $30M"</span>,
+  <span class="c-prop">onTime</span>: <span class="c-kw">true</span>,
+  <span class="c-prop">ready</span>: <span class="c-kw">true</span>,
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Timeline -->
+    <section id="experience" class="section">
+      <div class="section-header reveal">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Experience</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-rail"></div>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-meta">
+              <span class="tl-date">Sep 2024 – Present</span>
+              <span class="tl-badge live"><span class="ping"></span> Current</span>
+            </div>
+            <h3 class="tl-role">Project Manager</h3>
+            <div class="tl-company">DET Strategic Consultants</div>
+            <ul class="tl-bullets">
+              <li>Managed end-to-end execution of <strong>land development and permitting projects</strong>, ensuring compliance with municipal, state, and regulatory requirements.</li>
+              <li>Coordinated permit expediting and plat submissions across agency reviews, revisions, and approvals.</li>
+              <li>Served as primary liaison between landowners, engineers, design teams, internal consultants, and regulatory agencies.</li>
+              <li>Prepared and submitted plats, permits, due diligence reports, and agency correspondence.</li>
+              <li>Monitored schedules and milestones, proactively identifying risks and mitigating delays.</li>
+              <li>Leveraged industry knowledge and agency relationships to streamline approval timelines.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Permitting</span><span>Land Development</span><span>Regulatory</span><span>Due Diligence</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-meta">
+              <span class="tl-date">Sep 2023 – Nov 2024</span>
+            </div>
+            <h3 class="tl-role">Project Manager / Field Manager</h3>
+            <div class="tl-company">Florida Power &amp; Light</div>
+            <ul class="tl-bullets">
+              <li>Directed multiple <strong>enterprise-level projects</strong>, defining scope, tasks, and timelines for on-time delivery.</li>
+              <li>Planned and maintained project schedules using <strong>Jira</strong>, <strong>Workfront</strong>, and <strong>MS Project</strong>.</li>
+              <li>Led <strong>data center decommissioning and migration</strong>, ensuring minimal downtime and regulatory compliance.</li>
+              <li>Developed migration plans, risk assessments, and contingency strategies.</li>
+              <li>Oversaw asset inventory, legacy hardware decommissioning, and environmentally compliant disposal.</li>
+              <li>Produced runbooks, post-migration testing, and executive-level performance reports.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Data Center Migration</span><span>Jira</span><span>Workfront</span><span>MS Project</span><span>Risk Management</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-meta">
+              <span class="tl-date">Jun 2007 – 2025</span>
+              <span class="tl-badge">18+ years</span>
+            </div>
+            <h3 class="tl-role">Project Manager / Field Manager</h3>
+            <div class="tl-company">JR Telecom Wiring Inc.</div>
+            <ul class="tl-bullets">
+              <li>Managed design, installation, and delivery of <strong>network and telecom infrastructure</strong> projects.</li>
+              <li>Led large-scale rollouts for <strong>national retail accounts</strong> and <strong>Department of Corrections</strong> facilities.</li>
+              <li>Managed budgets <strong>up to $30M</strong> across multi-site deployments.</li>
+              <li>Coordinated LAN/WAN installations, structured cabling, and network performance monitoring.</li>
+              <li>Negotiated vendor and service contracts; oversaw telecom, network, and system upgrades.</li>
+              <li>Managed teams, trained staff, and enforced service-level compliance.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>LAN/WAN</span><span>Structured Cabling</span><span>Vendor Mgmt</span><span>$30M Budgets</span><span>Multi-Site</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-meta">
+              <span class="tl-date">May 2020 – Jun 2022</span>
+            </div>
+            <h3 class="tl-role">Procurement Manager</h3>
+            <div class="tl-company">Securus Technology</div>
+            <ul class="tl-bullets">
+              <li>Developed <strong>sourcing strategies</strong> and led vendor negotiations.</li>
+              <li>Oversaw procurement contracts, cost controls, and supplier performance.</li>
+              <li>Implemented risk management strategies for supply agreements.</li>
+              <li>Tracked and reported procurement metrics to reduce cost and improve efficiency.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Sourcing</span><span>Contracts</span><span>Cost Controls</span><span>Supplier Mgmt</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-meta">
+              <span class="tl-date">2020</span>
+            </div>
+            <h3 class="tl-role">IT Drydock Project Manager</h3>
+            <div class="tl-company">Norwegian Cruise Line Holdings</div>
+            <ul class="tl-bullets">
+              <li>Managed budgets, schedules, and documentation for <strong>IT drydock projects</strong>.</li>
+              <li>Led <strong>network upgrades</strong>, POS system replacements, and infrastructure modernization.</li>
+              <li>Coordinated vendors and internal stakeholders in a matrix environment.</li>
+              <li>Maintained issue and risk logs; facilitated steering and project meetings.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Matrix Environment</span><span>POS Systems</span><span>Network Upgrades</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Project Highlights -->
+    <section id="projects" class="section">
+      <div class="section-header reveal">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Project Highlights</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal" data-tilt>
+          <div class="pc-glow"></div>
+          <div class="pc-header">
+            <div class="pc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 4v16"/></svg>
+            </div>
+            <span class="pc-tag">Utilities</span>
+          </div>
+          <h3>Florida Power &amp; Light</h3>
+          <p class="pc-desc">Data Center Decommissioning &amp; Migration, Firewall Automation, Network Modernization, Enterprise Application Rationalization.</p>
+          <ul class="pc-list">
+            <li>Zero-downtime migration strategy</li>
+            <li>Regulatory &amp; environmental compliance</li>
+            <li>Executive performance reporting</li>
+          </ul>
+        </article>
+
+        <article class="project-card reveal" data-tilt>
+          <div class="pc-glow"></div>
+          <div class="pc-header">
+            <div class="pc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l9 4v6c0 5-3.5 9-9 10-5.5-1-9-5-9-10V6l9-4z"/></svg>
+            </div>
+            <span class="pc-tag">Government</span>
+          </div>
+          <h3>Department of Corrections</h3>
+          <p class="pc-desc">Multi-site network &amp; telecom deployments across FLDOC (117 facilities), WADOC, NDCS, MODOC, VADOC, MIDOC, NJDOC.</p>
+          <ul class="pc-list">
+            <li>7 state-level agencies</li>
+            <li>117+ facilities in Florida alone</li>
+            <li>Security-first infrastructure rollouts</li>
+          </ul>
+        </article>
+
+        <article class="project-card reveal" data-tilt>
+          <div class="pc-glow"></div>
+          <div class="pc-header">
+            <div class="pc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+            </div>
+            <span class="pc-tag">Retail / Enterprise</span>
+          </div>
+          <h3>National Retail Accounts</h3>
+          <p class="pc-desc">Rollouts across a deep portfolio of national brands — quick-service, luxury, and duty-free.</p>
+          <div class="logo-marquee">
+            <div class="marquee-track">
+              <span>Apple</span><span>Walgreens</span><span>State Farm</span><span>TJ Maxx</span><span>Marshalls</span>
+              <span>Chanel</span><span>Saks Fifth Avenue</span><span>Volkswagen</span><span>Duty Free Americas</span>
+              <span>USMC</span><span>USAR</span><span>COACH</span><span>HomeGoods</span><span>Vitamin Shoppe</span>
+              <span>Tire Kingdom</span><span>Starbucks</span><span>KFC</span><span>Wendy's</span><span>Popeyes</span>
+              <span>McDonald's</span><span>Concessions Int'l</span>
+              <!-- duplicate for seamless loop -->
+              <span>Apple</span><span>Walgreens</span><span>State Farm</span><span>TJ Maxx</span><span>Marshalls</span>
+              <span>Chanel</span><span>Saks Fifth Avenue</span><span>Volkswagen</span><span>Duty Free Americas</span>
+              <span>USMC</span><span>USAR</span><span>COACH</span><span>HomeGoods</span><span>Vitamin Shoppe</span>
+              <span>Tire Kingdom</span><span>Starbucks</span><span>KFC</span><span>Wendy's</span><span>Popeyes</span>
+              <span>McDonald's</span><span>Concessions Int'l</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-tilt>
+          <div class="pc-glow"></div>
+          <div class="pc-header">
+            <div class="pc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h18M12 3v18M5 5l14 14M19 5L5 19"/></svg>
+            </div>
+            <span class="pc-tag">Transportation</span>
+          </div>
+          <h3>Department of Transportation</h3>
+          <p class="pc-desc">West Virginia &amp; Florida — network infrastructure rollouts and upgrades across state-level transportation systems.</p>
+          <ul class="pc-list">
+            <li>Mission-critical uptime</li>
+            <li>Multi-state coordination</li>
+          </ul>
+        </article>
+
+        <article class="project-card reveal" data-tilt>
+          <div class="pc-glow"></div>
+          <div class="pc-header">
+            <div class="pc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12l20-8-8 20-2-9-10-3z"/></svg>
+            </div>
+            <span class="pc-tag">Aviation</span>
+          </div>
+          <h3>International Airports</h3>
+          <p class="pc-desc">LAX · MCO · MIA — Network infrastructure modernization and upgrades in highly regulated airport environments.</p>
+          <ul class="pc-list">
+            <li>TSA / airport operations coordination</li>
+            <li>High-throughput fiber &amp; cabling</li>
+          </ul>
+        </article>
+
+        <article class="project-card reveal" data-tilt>
+          <div class="pc-glow"></div>
+          <div class="pc-header">
+            <div class="pc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+            </div>
+            <span class="pc-tag">Maritime</span>
+          </div>
+          <h3>Norwegian Cruise Line</h3>
+          <p class="pc-desc">IT Drydock projects — shipboard network upgrades, POS replacements, and infrastructure modernization within tight drydock windows.</p>
+          <ul class="pc-list">
+            <li>Fixed-window execution</li>
+            <li>Vendor &amp; matrix coordination</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="section-header reveal">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Skills &amp; Competencies</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="skills-wrap">
+        <div class="skill-group reveal">
+          <h3 class="skill-title">Core Competencies</h3>
+          <div class="skill-tags">
+            <span>Project Management</span>
+            <span>Program Management</span>
+            <span>Regulatory &amp; Permitting</span>
+            <span>Risk Management</span>
+            <span>Stakeholder Management</span>
+            <span>Budget &amp; Forecasting</span>
+            <span>Schedule &amp; Milestone Tracking</span>
+            <span>Compliance Management</span>
+            <span>Documentation Control</span>
+            <span>Process Improvement</span>
+            <span>Agile · Scrum · Waterfall</span>
+            <span>Metrics &amp; Reporting</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-title">Technical &amp; Industry</h3>
+          <div class="skill-bars">
+            <div class="bar-row"><span>Network Infrastructure</span><div class="bar"><i data-level="95"></i></div></div>
+            <div class="bar-row"><span>Telecommunications Systems</span><div class="bar"><i data-level="95"></i></div></div>
+            <div class="bar-row"><span>Fiber &amp; Structured Cabling</span><div class="bar"><i data-level="92"></i></div></div>
+            <div class="bar-row"><span>Data Center Operations</span><div class="bar"><i data-level="90"></i></div></div>
+            <div class="bar-row"><span>Security &amp; Surveillance</span><div class="bar"><i data-level="85"></i></div></div>
+            <div class="bar-row"><span>Regulatory Compliance</span><div class="bar"><i data-level="93"></i></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-title">Tools</h3>
+          <div class="tool-grid">
+            <div class="tool">Jira</div>
+            <div class="tool">Workfront</div>
+            <div class="tool">MS Project</div>
+            <div class="tool">MS Office</div>
+            <div class="tool">SharePoint</div>
+            <div class="tool">Confluence</div>
+            <div class="tool">Smartsheet</div>
+            <div class="tool">Visio</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="section-header reveal">
+        <span class="section-num">05</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contact-inner reveal">
+        <h3 class="contact-heading">Have a project, migration, or rollout that needs a steady hand?</h3>
+        <p class="contact-sub">
+          I'd love to hear about your initiative. Whether it's a data center migration, a multi-site telecom deployment,
+          or a complex permitting engagement — let's talk.
+        </p>
+
+        <div class="contact-cards">
+          <a class="contact-card" href="mailto:Dguzman0524@gmail.com">
+            <div class="cc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </div>
+            <div>
+              <span class="cc-label">Email</span>
+              <strong>Dguzman0524@gmail.com</strong>
+            </div>
+          </a>
+          <a class="contact-card" href="tel:+13053307671">
+            <div class="cc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <span class="cc-label">Phone</span>
+              <strong>(305) 330-7671</strong>
+            </div>
+          </a>
+          <a class="contact-card" href="https://www.linkedin.com/in/itpmdavid-guzman" target="_blank" rel="noopener">
+            <div class="cc-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8h4.56v14H.22V8zM8.5 8h4.37v1.92h.06c.61-1.16 2.1-2.38 4.33-2.38 4.63 0 5.49 3.05 5.49 7.01V22h-4.56v-6.2c0-1.48-.03-3.38-2.06-3.38-2.06 0-2.37 1.61-2.37 3.27V22H8.5V8z"/></svg>
+            </div>
+            <div>
+              <span class="cc-label">LinkedIn</span>
+              <strong>itpmdavid-guzman</strong>
+            </div>
+          </a>
+          <div class="contact-card static">
+            <div class="cc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="cc-label">Location</span>
+              <strong>Ocala, FL</strong>
+            </div>
+          </div>
+        </div>
+
+        <a href="mailto:Dguzman0524@gmail.com" class="btn btn-primary big">
+          <span>Send a message</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© <span id="year"></span> David Guzman — Project Manager</div>
+    <div class="foot-meta">Built with care · Dark mode by default</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
